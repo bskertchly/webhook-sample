@@ -1,0 +1,58 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{A1234567-1234-1234-1234-123456789012}"
+EndProject
+
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RealtimeWebhooks.Api", "src\RealtimeWebhooks.Api\RealtimeWebhooks.Api.csproj", "{B1234567-1234-1234-1234-123456789012}"
+EndProject
+
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RealtimeWebhooks.Application", "src\RealtimeWebhooks.Application\RealtimeWebhooks.Application.csproj", "{C1234567-1234-1234-1234-123456789012}"
+EndProject
+
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RealtimeWebhooks.Domain", "src\RealtimeWebhooks.Domain\RealtimeWebhooks.Domain.csproj", "{D1234567-1234-1234-1234-123456789012}"
+EndProject
+
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RealtimeWebhooks.Infrastructure", "src\RealtimeWebhooks.Infrastructure\RealtimeWebhooks.Infrastructure.csproj", "{E1234567-1234-1234-1234-123456789012}"
+EndProject
+
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RealtimeWebhooks.Shared", "src\RealtimeWebhooks.Shared\RealtimeWebhooks.Shared.csproj", "{F1234567-1234-1234-1234-123456789012}"
+EndProject
+
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B1234567-1234-1234-1234-123456789012}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1234567-1234-1234-1234-123456789012}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1234567-1234-1234-1234-123456789012}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1234567-1234-1234-1234-123456789012}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C1234567-1234-1234-1234-123456789012}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C1234567-1234-1234-1234-123456789012}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C1234567-1234-1234-1234-123456789012}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C1234567-1234-1234-1234-123456789012}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D1234567-1234-1234-1234-123456789012}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D1234567-1234-1234-1234-123456789012}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D1234567-1234-1234-1234-123456789012}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D1234567-1234-1234-1234-123456789012}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E1234567-1234-1234-1234-123456789012}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E1234567-1234-1234-1234-123456789012}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E1234567-1234-1234-1234-123456789012}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E1234567-1234-1234-1234-123456789012}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F1234567-1234-1234-1234-123456789012}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F1234567-1234-1234-1234-123456789012}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F1234567-1234-1234-1234-123456789012}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F1234567-1234-1234-1234-123456789012}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{B1234567-1234-1234-1234-123456789012} = {A1234567-1234-1234-1234-123456789012}
+		{C1234567-1234-1234-1234-123456789012} = {A1234567-1234-1234-1234-123456789012}
+		{D1234567-1234-1234-1234-123456789012} = {A1234567-1234-1234-1234-123456789012}
+		{E1234567-1234-1234-1234-123456789012} = {A1234567-1234-1234-1234-123456789012}
+		{F1234567-1234-1234-1234-123456789012} = {A1234567-1234-1234-1234-123456789012}
+	EndGlobalSection
+EndGlobal
